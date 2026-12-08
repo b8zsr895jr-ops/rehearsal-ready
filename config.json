@@ -1,0 +1,36 @@
+{
+  "global": {
+    "announcement": {
+      "id": "welcome-2026",
+      "emoji": "🎉",
+      "title": "Welcome to Rehearsal Ready!",
+      "message": "Try something new every day. Tap the big green card to start.",
+      "expires": "2026-12-31"
+    },
+    "featuredPick": null,
+    "tips": [],
+    "scaleRotation": [],
+    "assignments": []
+  },
+  "bands": {
+    "RCDS": {
+      "announcement": {
+        "id": "rcds-winter-concert",
+        "emoji": "🎶",
+        "title": "Winter Concert Thursday",
+        "message": "Call time 6:30pm. Concert black. Bring your folder and a pencil!",
+        "expires": "2026-12-17"
+      },
+      "featuredPick": "Tuning Lab",
+      "tips": [
+        "Concert week: tune with the Tuning Lab every night.",
+        "Mark your breaths in pencil before Thursday."
+      ],
+      "scaleRotation": [10, 3, 8],
+      "assignments": []
+    }
+  },
+  "hiddenFeatures": [],
+  "latestBuild": 22,
+  "updateMessage": "A new version of Rehearsal Ready is ready. Tap to update."
+}
